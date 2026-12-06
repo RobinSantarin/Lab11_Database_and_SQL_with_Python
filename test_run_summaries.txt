@@ -1,0 +1,51 @@
+LAB PROCEDURES
+SQLite database created: students.db
+Student records available: 9
+Course records available: 5
+Executed observation queries: 20
+CSV exported: students_export.csv
+Actual Output 1: [('Anna Reyes', 'BS ECE'), ('Beatrice Lee', 'BS ECE')]
+Actual Output 2: [(1, 'Anna Reyes', 'BS ECE', 4), (3, 'Mika Santos', 'BS CE', 2), (5, 'Elena Perez', 'BS COE', 3), (6, 'Marco de la Cruz', 'BS CE', 1), (7, 'Beatrice Lee', 'BS ECE', 4), (8, 'Jose Rivera', 'BS COE', 3), (10, 'Evelyn Reyes', 'BS COE', 2), (11, 'SANTARIN', 'BS ECE', 2)]
+Actual Output 3: [('BS CE', 2), ('BS COE', 3), ('BS ECE', 3)]
+Actual Output 4: [(1, 'Anna Reyes', 'BS ECE', 4, 'Graduating'), (3, 'Mika Santos', 'BS CE', 2, 'Regular'), (5, 'Elena Perez', 'BS COE', 3, 'Regular'), (6, 'Marco de la Cruz', 'BS CE', 1, 'Regular'), (7, 'Beatrice Lee', 'BS ECE', 4, 'Graduating'), (8, 'Jose Rivera', 'BS COE', 3, 'Regular'), (9, 'Mia Velasquez', 'BS XYZ', 1, 'Regular'), (10, 'Evelyn Reyes', 'BS COE', 2, 'Regular'), (11, 'SANTARIN', 'BS ECE', 2, 'Regular')]
+Actual Output 5: [('Anna Reyes', 'Electronics and Communications Engineering'), ('Mika Santos', 'Civil Engineering'), ('Elena Perez', 'Computer Engineering'), ('Marco de la Cruz', 'Civil Engineering'), ('Beatrice Lee', 'Electronics and Communications Engineering'), ('Jose Rivera', 'Computer Engineering'), ('Mia Velasquez', None), ('Evelyn Reyes', 'Computer Engineering'), ('SANTARIN', 'Electronics and Communications Engineering')]
+Actual Output 6: (1,)
+Actual Output 7: [('BS ECE', 4), ('BS COE', 3), ('BS CE', 2), ('BS XYZ', 1)]
+Actual Output 8: [(6, 'Marco de la Cruz', 'BS CE', 1), (8, 'Jose Rivera', 'BS COE', 3), (10, 'Evelyn Reyes', 'BS COE', 2)]
+Actual Output 9: [('Anna Reyes',), ('Elena Perez',), ('Beatrice Lee',), ('Jose Rivera',), ('Mia Velasquez',), ('Evelyn Reyes',)]
+Actual Output 10: [(9, 'Mia Velasquez', 'BS XYZ', 1)]
+Actual Output 11: [('BS CE', 2, 1.5), ('BS COE', 3, 2.6666666666666665), ('BS ECE', 3, 3.3333333333333335), ('BS XYZ', 1, 1.0)]
+Actual Output 12: [('Anna Reyes', 'A'), ('Mika Santos', 'M'), ('Elena Perez', 'E'), ('Marco de la Cruz', 'M'), ('Beatrice Lee', 'B'), ('Jose Rivera', 'J'), ('Mia Velasquez', 'M'), ('Evelyn Reyes', 'E'), ('SANTARIN', 'S')]
+Actual Output 13: (11, 'SANTARIN', 'BS ECE', 2)
+Actual Output 14: [('BS ECE', 3)]
+Actual Output 15: [('BS ECE',), ('BS CE',), ('BS COE',)]
+Actual Output 16: [(6, 'Marco de la Cruz', 'BS CE', 1)]
+Actual Output 17: [(1,)]
+Actual Output 18: [('Elena Perez', 3, 'Computer Engineering'), ('Jose Rivera', 3, 'Computer Engineering'), ('Evelyn Reyes', 2, 'Computer Engineering')]
+Actual Output 19: Error: no such table: unknown_table
+Actual Output 20: [('BS COE', 3), ('BS ECE', 3)]
+Database connection closed.
+
+EXERCISE 1
+Course Enrollment Tracker
+Students seeded: 10
+Courses seeded: 5
+Enrollment records: 16
+Warning: duplicate enrollment or invalid student/course ID.
+Courses for SANTARIN: [(1, 'Python Programming'), (2, 'Database Systems')]
+Students in course 1: [(2, 'Ana Reyes'), (4, 'Carla Cruz'), (6, 'Ella Garcia'), (1, 'SANTARIN')]
+Enrollment database closed.
+
+EXERCISE 2
+Attendance Recording System
+Saved: 1
+Saved: 1
+All attendance: [('Ana Reyes', '2026-11-28', 'Absent'), ('SANTARIN', '2026-11-28', 'Present')]
+Filter by student (DATE()): [('SANTARIN', '2026-11-28', 'Present')]
+Filter by date (DATE()): [('Ana Reyes', '2026-11-28', 'Absent'), ('SANTARIN', '2026-11-28', 'Present')]
+Dashboard summary: [('2026-11-28', 'Absent', 1), ('2026-11-28', 'Present', 1)]
+Attendance database closed.
+
+EXERCISE 3
+Profile updated successfully; PNG upload validated, stored, associated with user_id=1, and rendered on the dashboard.
+Invalid .txt upload rejected.
